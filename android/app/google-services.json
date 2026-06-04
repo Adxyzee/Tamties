@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985972306194",
+    "project_id": "projecttamties-jpvmew",
+    "storage_bucket": "projecttamties-jpvmew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985972306194:android:1d6a5b4e315c9ceca703cb",
+        "android_client_info": {
+          "package_name": "com.example.projek_tama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfVJwZ29EbYV8MhzBIDqZDGyLeDNZgmVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

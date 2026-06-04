@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "projecttamties-jpvmew",
+          "appId": "1:985972306194:android:1d6a5b4e315c9ceca703cb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "projecttamties-jpvmew",
+          "configurations": {
+            "android": "1:985972306194:android:1d6a5b4e315c9ceca703cb",
+            "ios": "1:985972306194:ios:a3d535970d2e7896a703cb",
+            "macos": "1:985972306194:ios:a3d535970d2e7896a703cb",
+            "web": "1:985972306194:web:16bee5ae68130f35a703cb",
+            "windows": "1:985972306194:web:2da8f2eecef06d40a703cb"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
